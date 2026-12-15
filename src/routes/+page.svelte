@@ -10,10 +10,53 @@
 </script>
 
 <svelte:head>
-    <title>A louer à Veysonnaz</title>
-    <meta name="description" content="" />
+    <title>{$t("home.to_rent")}</title>
+    <meta name="description" content="{$t("home.description")}" />
+    <meta name="keywords" content="{$t("home.keywords")}" />
 </svelte:head>
 
+<style>
+    .season-banner {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.75rem;
+        margin-top: 1rem;
+        padding: 0.9rem 1.5rem;
+        border-radius: 12px;
+        background: linear-gradient(135deg, var(--color-theme-1, #2a6f97), var(--color-theme-2, #61a5c2));
+        color: #fff;
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+        text-align: center;
+    }
+    .season-banner-text {
+        font-size: 1.15em;
+        font-weight: 600;
+        letter-spacing: 0.02em;
+    }
+    .season-banner-icon {
+        font-size: 1.4em;
+    }
+    @media (max-width: 600px) {
+        .season-banner-text {
+            font-size: 1em;
+        }
+        .season-banner {
+            padding: 0.7rem 1rem;
+        }
+    }
+</style>
+<div class="row">
+    <div class="col-12">
+        <div class="season-banner">
+            <span class="season-banner-icon">🏔️</span>
+            <span class="season-banner-text">
+                A saisir&nbsp;! L'appartement est disponible pour la saison 2026/2027 — réservez dès maintenant&nbsp;!
+            </span>
+            <span class="season-banner-icon">❄️</span>
+        </div>
+    </div>
+</div>
 <div class="row justify-center align-center mt-4">
     <div class="col-6 col-sm-12 px-4 border-0" style="font-size: 1.3em;">
         <h2 class="text-center py-2">{$t("home.title")}</h2>

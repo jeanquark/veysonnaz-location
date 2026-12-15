@@ -33,12 +33,6 @@
 
 <style>
     .app {
-        /* min-height: 100vh;
-        margin: 0;
-        position: relative;
-        display: flex;
-        flex-direction: column;
-        justify-content: flex-start; */
         display: flex;
         flex-direction: column;
         min-height: 100vh;
@@ -56,11 +50,5 @@
         flex-direction: column;
         min-height: 100vh;
         margin: 0;
-    }
-    .container {
-        /* position: relative;
-        width: 100%;
-        overflow: hidden;
-        flex: 1; */
     }
 </style>
