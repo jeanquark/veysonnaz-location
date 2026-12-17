@@ -33,6 +33,7 @@
         font-size: 1.15em;
         font-weight: 600;
         letter-spacing: 0.02em;
+        line-height: 1.7;
     }
     .season-banner-icon {
         font-size: 1.4em;
@@ -51,7 +52,8 @@
         <div class="season-banner">
             <span class="season-banner-icon">🏔️</span>
             <span class="season-banner-text">
-                A saisir&nbsp;! L'appartement est disponible pour la saison 2026/2027 — réservez dès maintenant&nbsp;!
+                A saisir&nbsp;! L'appartement est disponible pour la saison 2026/2027 — réservez dès maintenant&nbsp;!<br />
+                <span style="font-weight: 600;">Cuisine remise à neuf en 2026!</span>
             </span>
             <span class="season-banner-icon">❄️</span>
         </div>
@@ -92,7 +94,7 @@
     <div class="col-4 col-sm-12 col-xs-12 border-0 pa-5">
         <div class="img-hover-zoom">
             <img
-                src="{base}/images/salle_a_manger_1024.jpg"
+                src="{base}/images/salle_a_manger.jpg"
                 width="100%"
                 alt="Salle à manger"
             />
@@ -104,7 +106,7 @@
     <div class="col-4 col-sm-12 col-xs-12 border-0 pa-5">
         <div class="img-hover-zoom">
             <img
-                src="{base}/images/cuisine_1024.jpg"
+                src="{base}/images/cuisine1.jpg"
                 width="100%"
                 alt="Cuisine"
             />
@@ -115,7 +117,7 @@
     </div>
     <div class="col-4 col-sm-12 col-xs-12 border-0 pa-5">
         <div class="img-hover-zoom">
-            <img src="{base}/images/salon3.jpg" width="100%" alt="Intérieur" />
+            <img src="{base}/images/interieur.jpg" width="100%" alt="Intérieur" />
         </div>
         <p class="text-center pt-2">
             {$t("home.interieur")}
