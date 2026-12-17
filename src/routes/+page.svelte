@@ -16,12 +16,52 @@
 </svelte:head>
 
 <style>
+    .season-banner-wrapper {
+        position: relative;
+        margin-top: 1.75rem;
+    }
+    .kitchen-ribbon {
+        position: absolute;
+        top: 1.5rem;
+        right: 4%;
+        transform: rotate(20deg);
+        background: #b23a48;
+        color: #fff;
+        font-size: 1.15em;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        padding: 0.4rem 1.25rem;
+        white-space: nowrap;
+        box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+        z-index: 1;
+    }
+    /* folded forked ribbon ends */
+    .kitchen-ribbon::before,
+    .kitchen-ribbon::after {
+        content: "";
+        position: absolute;
+        top: 0.45rem;
+        z-index: -1;
+        border-style: solid;
+    }
+    .kitchen-ribbon::before {
+        left: -0.85rem;
+        border-width: 1em 0 1em 0.85rem;
+        border-color: #b23a48 transparent;
+        filter: brightness(0.75);
+    }
+    .kitchen-ribbon::after {
+        right: -0.85rem;
+        border-width: 1em 0.85rem 1em 0;
+        border-color: #b23a48 transparent;
+        filter: brightness(0.75);
+    }
     .season-banner {
         display: flex;
         align-items: center;
         justify-content: center;
         gap: 0.75rem;
-        margin-top: 1rem;
+        margin-top: 0;
         padding: 0.9rem 1.5rem;
         border-radius: 12px;
         background: linear-gradient(135deg, var(--color-theme-1, #2a6f97), var(--color-theme-2, #61a5c2));
@@ -42,6 +82,10 @@
         .season-banner-text {
             font-size: 1em;
         }
+        .kitchen-ribbon {
+            font-size: 0.75em;
+            right: 2%;
+        }
         .season-banner {
             padding: 0.7rem 1rem;
         }
@@ -49,13 +93,15 @@
 </style>
 <div class="row">
     <div class="col-12">
-        <div class="season-banner">
-            <span class="season-banner-icon">🏔️</span>
-            <span class="season-banner-text">
-                A saisir&nbsp;! L'appartement est disponible pour la saison 2026/2027 — réservez dès maintenant&nbsp;!<br />
-                <span style="font-weight: 600;">Cuisine remise à neuf en 2026!</span>
-            </span>
-            <span class="season-banner-icon">❄️</span>
+        <div class="season-banner-wrapper">
+            <span class="kitchen-ribbon">Cuisine remise à neuf en 2026&excl;</span>
+            <div class="season-banner">
+                <span class="season-banner-icon">🏔️</span>
+                <span class="season-banner-text">
+                    A saisir&nbsp;! L'appartement est disponible pour la saison 2026/2027 — réservez dès maintenant&nbsp;!
+                </span>
+                <span class="season-banner-icon">❄️</span>
+            </div>
         </div>
     </div>
 </div>
